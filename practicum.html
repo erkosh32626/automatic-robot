@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Synapse | Жеке практикум</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar glass-panel">
+        <a class="brand" href="index.html">SYNAPSE</a>
+        <div class="nav-shell">
+          <nav class="nav-links" aria-label="Основная навигация">
+            <a class="nav-link" href="index.html">Басты бет</a>
+            <a class="nav-link is-active" href="practicum.html">Жеке практикум</a>
+            <a class="nav-link" href="laboratory.html">Зертхана</a>
+          </nav>
+        </div>
+        <div class="topbar-actions">
+          <a class="login-btn" href="#">Кіру</a>
+          <div class="avatar-pill" aria-label="Профиль">А</div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <section class="quiz-shell glass-panel">
+          <div class="quiz-head">
+            <div>
+              <p class="eyebrow">Интерактивті квиз</p>
+              <h1>Жеке практикум</h1>
+            </div>
+            <div class="quiz-meta" id="quiz-status">Сұрақ 1 / 10</div>
+          </div>
+
+          <div class="subject-panel glass-panel">
+            <div class="subject-panel__header">
+              <div>
+                <h2>Пәндерді таңдаңыз</h2>
+                <p>Дәл 2 пән таңдаңыз. Жүйе үйлесімсіз комбинацияларды блоктайды.</p>
+              </div>
+              <div class="subject-hint" id="subject-hint">Таңдау жасауға дайын</div>
+            </div>
+            <div class="subject-grid" id="subject-grid"></div>
+            <div class="subject-warning hidden" id="subject-warning"></div>
+          </div>
+
+          <div class="quiz-progress" aria-label="Прогресс">
+            <div class="quiz-progress__fill" id="quiz-progress-fill"></div>
+          </div>
+
+          <div class="quiz-layout">
+            <div class="quiz-card">
+              <p class="quiz-question" id="question-text">Сұрақ жүктелуде…</p>
+              <div class="quiz-options" id="quiz-options"></div>
+              <div class="quiz-feedback" id="feedback"></div>
+              <button class="next-btn hidden" id="next-btn" type="button">Келесі сұрақ</button>
+            </div>
+
+            <aside class="status-panel glass-panel">
+              <div class="status-panel__head">
+                <h3>Сұрақтар статусы</h3>
+                <button class="status-toggle" id="status-toggle" type="button" aria-label="Toggle status grid">⌄</button>
+              </div>
+              <div class="status-grid" id="status-grid"></div>
+            </aside>
+          </div>
+
+          <div class="quiz-summary hidden" id="quiz-summary"></div>
+          <div class="quiz-meta" id="quiz-progress-text">0%</div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>

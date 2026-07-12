@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Synapse — интеллектуалды оқу платформасы" />
+    <title>Synapse | Басты бет</title>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.28/build/spline-viewer.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="page-home">
+    <div class="page-shell">
+      <header class="topbar glass-panel">
+        <a class="brand" href="index.html">SYNAPSE</a>
+        <div class="nav-shell">
+          <nav class="nav-links" aria-label="Основная навигация">
+            <a class="nav-link is-active" href="index.html">Басты бет</a>
+            <a class="nav-link" href="practicum.html">Жеке практикум</a>
+            <a class="nav-link" href="laboratory.html">Зертхана</a>
+          </nav>
+        </div>
+        <div class="topbar-actions">
+          <a class="login-btn" href="#">Кіру</a>
+          <div class="avatar-pill" aria-label="Профиль">А</div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <section class="hero glass-panel">
+          <div class="hero-copy">
+            <p class="eyebrow">Synapse • adaptive • premium</p>
+            <h1>Интеллектуалды оқу жаңа деңгейге көтерілді.</h1>
+            <p class="lead">
+              3D нейрондық модель, интерактивті квиз және smart-аналитика бір платформада жұмыс істейді.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="practicum.html">Жеке практикум</a>
+              <a class="btn btn-secondary" href="laboratory.html">Зертхана</a>
+            </div>
+            <div class="hero-badges">
+              <span class="pill">AI-модель</span>
+              <span class="pill">Нақты уақыттағы прогресс</span>
+              <span class="pill">Топтық жұмыс</span>
+            </div>
+          </div>
+
+          <div class="hero-media" aria-label="3D модель">
+            <div class="hero-media__header">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="media-label">3D Brain Model</span>
+            </div>
+            <div class="spline-frame">
+              <div class="spline-overlay" aria-hidden="true">
+                <span>Neural map live</span>
+                <strong>Adaptive intelligence</strong>
+              </div>
+              <spline-viewer url="https://my.spline.design/particleaibrain-w5yyXOvXScQ6AmXANqnFJkzu/"></spline-viewer>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-grid">
+          <article class="feature-card glass-panel">
+            <h3>Жылдам дайындық</h3>
+            <p>Қысқа практикалық жаттығулар мен адаптивті ритм арқылы білім алуға оңай.</p>
+          </article>
+          <article class="feature-card glass-panel">
+            <h3>Интерактивті аналитика</h3>
+            <p>Нәтижелер мен прогресс әр қадамда нақты көрсетіледі.</p>
+          </article>
+          <article class="feature-card glass-panel">
+            <h3>Коллаборативті орта</h3>
+            <p>Топтық зертхана мен shared-кеңістік бірге жұмыс істейді.</p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer glass-panel">
+        <p>© 2026 Synapse. Барлық құқықтар қорғалған.</p>
+        <div class="footer-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">Email</a>
+          <a href="#">Instagram</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./js/app.js"></script>
+    <script src="./js/smart-monitor.js"></script>
+  </body>
+</html>
